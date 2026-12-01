@@ -134,7 +134,7 @@
     "latitude": 47.069958,
     "longitude": 12.701578,
     "fotoWebcamId": "adlersruhe",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Adlersruhe"
     ]
@@ -674,7 +674,7 @@
     "latitude": 47.126081,
     "longitude": 11.696721,
     "fotoWebcamId": "hotel-berghaus",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Alpinhotel Berghaus"
     ]
@@ -807,7 +807,7 @@
     "latitude": 47.4032,
     "longitude": 9.938801,
     "fotoWebcamId": "andelsbuch",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Andelsbuch - Vordere Niederealpe"
     ]
@@ -840,7 +840,7 @@
     "latitude": 47.042463,
     "longitude": 13.215336,
     "fotoWebcamId": "ankogel-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Ankogel Nord"
     ]
@@ -852,7 +852,7 @@
     "latitude": 47.027039,
     "longitude": 13.19056,
     "fotoWebcamId": "ankogel-sued",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Ankogel Süd"
     ]
@@ -1072,7 +1072,7 @@
     "latitude": 46.962005,
     "longitude": 12.98232,
     "fotoWebcamId": "burgstalleralm",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Burgstalleralm / Astental"
     ]
@@ -1342,39 +1342,11 @@
     "longitude": 13.06052
   },
   {
-    "name": "Bad Kleinkirchheim - Bachlift",
-    "url": "https://content.bergfex.at/webcam/?id=11540&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.812459,
-    "longitude": 13.783802
-  },
-  {
     "name": "Bad Kleinkirchheim - Brunnach 2",
     "url": "https://content.bergfex.at/webcam/?id=23385&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
     "latitude": 46.856532,
     "longitude": 13.749977
-  },
-  {
-    "name": "Bad Kleinkirchheim - Maibrunn Berg",
-    "url": "https://content.bergfex.at/webcam/?id=9607&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.789666,
-    "longitude": 13.793786
-  },
-  {
-    "name": "Bad Kleinkirchheim - Rosennock / Wiesernock",
-    "url": "https://content.bergfex.at/webcam/?id=9606&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.847149,
-    "longitude": 13.738741
-  },
-  {
-    "name": "Bad Kleinkirchheim - Sonnleitenlift",
-    "url": "https://content.bergfex.at/webcam/?id=11208&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.844938,
-    "longitude": 13.763769
   },
   {
     "name": "Bad Kleinkirchheim 2",
@@ -2921,9 +2893,21 @@
     "latitude": 46.856838,
     "longitude": 13.750324,
     "fotoWebcamId": "brunnach",
-    "captureInterval": 300,
+    "captureInterval": 1800,
     "aliases": [
       "Bad Kleinkirchheim - Brunnach"
+    ]
+  },
+  {
+    "name": "BKK - Bachareal",
+    "url": "https://www.foto-webcam.eu/webcam/bachlift/",
+    "provider": "foto-webcam",
+    "latitude": 46.812459,
+    "longitude": 13.783802,
+    "fotoWebcamId": "bachlift",
+    "captureInterval": 1800,
+    "aliases": [
+      "Bad Kleinkirchheim - Bachlift"
     ]
   },
   {
@@ -2933,7 +2917,7 @@
     "latitude": 46.78337,
     "longitude": 13.826816,
     "fotoWebcamId": "countrytrail",
-    "captureInterval": 300,
+    "captureInterval": 1800,
     "aliases": [
       "BKK - Country Trail"
     ]
@@ -2945,9 +2929,21 @@
     "latitude": 46.786094,
     "longitude": 13.818127,
     "fotoWebcamId": "kaiserburg",
-    "captureInterval": 300,
+    "captureInterval": 1800,
     "aliases": [
       "Bad Kleinkirchheim - Kaiserburg"
+    ]
+  },
+  {
+    "name": "BKK - Maibrunn Berg",
+    "url": "https://www.foto-webcam.eu/webcam/maibrunn/",
+    "provider": "foto-webcam",
+    "latitude": 46.789666,
+    "longitude": 13.793786,
+    "fotoWebcamId": "maibrunn",
+    "captureInterval": "600",
+    "aliases": [
+      "Bad Kleinkirchheim - Maibrunn Berg"
     ]
   },
   {
@@ -2957,16 +2953,31 @@
     "latitude": 46.828107,
     "longitude": 13.742373,
     "fotoWebcamId": "nockalm-berg",
-    "captureInterval": 300
+    "captureInterval": 1800
   },
   {
-    "name": "BKK - Rollbob",
-    "url": "https://www.foto-webcam.eu/webcam/rollbob/",
+    "name": "BKK - Scharte",
+    "url": "https://www.foto-webcam.eu/webcam/rosennockabfahrt/",
     "provider": "foto-webcam",
-    "latitude": 46.812242,
-    "longitude": 13.798735,
-    "fotoWebcamId": "rollbob",
-    "captureInterval": 300
+    "latitude": 46.847149,
+    "longitude": 13.738741,
+    "fotoWebcamId": "rosennockabfahrt",
+    "captureInterval": 1800,
+    "aliases": [
+      "Bad Kleinkirchheim - Rosennock / Wiesernock"
+    ]
+  },
+  {
+    "name": "BKK - Sonnleitenlift",
+    "url": "https://www.foto-webcam.eu/webcam/sonnleitenlift/",
+    "provider": "foto-webcam",
+    "latitude": 46.844938,
+    "longitude": 13.763769,
+    "fotoWebcamId": "sonnleitenlift",
+    "captureInterval": 1800,
+    "aliases": [
+      "Bad Kleinkirchheim - Sonnleitenlift"
+    ]
   },
   {
     "name": "BKK - Spitzeck",
@@ -2999,7 +3010,7 @@
     "latitude": 46.813377,
     "longitude": 13.799184,
     "fotoWebcamId": "kaiserburg-tal",
-    "captureInterval": 300,
+    "captureInterval": 1800,
     "aliases": [
       "Bad Kleinkirchheim - Thermenschuss"
     ]
@@ -3011,7 +3022,7 @@
     "latitude": 46.829511,
     "longitude": 13.745009,
     "fotoWebcamId": "wiesernock",
-    "captureInterval": "600",
+    "captureInterval": 1800,
     "aliases": [
       "BKK - Wiesernock"
     ]
@@ -3037,7 +3048,7 @@
     "latitude": 47.156955,
     "longitude": 9.818069,
     "fotoWebcamId": "bludenz",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bludenz"
     ]
@@ -3049,7 +3060,7 @@
     "latitude": 47.15527,
     "longitude": 9.82063,
     "fotoWebcamId": "bludenz-zentrum",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bludenz Zentrum"
     ]
@@ -3061,7 +3072,7 @@
     "latitude": 47.025269,
     "longitude": 11.095297,
     "fotoWebcamId": "bockkogel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bockkogel"
     ]
@@ -3337,7 +3348,7 @@
     "latitude": 46.995787,
     "longitude": 11.26339,
     "fotoWebcamId": "bremerhuette",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bremerhütte"
     ]
@@ -3370,7 +3381,7 @@
     "latitude": 47.885125,
     "longitude": 14.157028,
     "fotoWebcamId": "burg-altpernstein",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Burg Altpernstein"
     ]
@@ -3558,7 +3569,7 @@
     "latitude": 47.574606,
     "longitude": 13.042405,
     "fotoWebcamId": "stahlhaus",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Chalet Anna Maria",
@@ -3567,7 +3578,7 @@
     "latitude": 47.20921365787,
     "longitude": 10.140728634,
     "fotoWebcamId": "annamarialech",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Chalet Anna Maria"
     ]
@@ -3715,7 +3726,7 @@
     "latitude": 47.285447,
     "longitude": 9.890544,
     "fotoWebcamId": "damuels",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Damüls",
       "Faschina - Hotel Alpenblume"
@@ -3791,7 +3802,7 @@
     "latitude": 46.730812,
     "longitude": 13.088379,
     "fotoWebcamId": "dellach",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Dellach im Drautal"
     ]
@@ -3817,7 +3828,7 @@
     "latitude": 47.34574,
     "longitude": 10.025573,
     "fotoWebcamId": "diedamskopf",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Diedamskopf Bergstation",
@@ -3903,7 +3914,7 @@
     "latitude": 46.60355,
     "longitude": 13.67034,
     "fotoWebcamId": "dobratsch",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Dobratsch 3"
     ]
@@ -3929,7 +3940,7 @@
     "latitude": 46.789667,
     "longitude": 12.78353,
     "fotoWebcamId": "dolomitenhuette",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Dolomitenhütte"
     ]
@@ -4021,7 +4032,7 @@
     "latitude": 47.388064,
     "longitude": 9.75051,
     "fotoWebcamId": "dornbirn",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Karren"
     ]
@@ -4197,7 +4208,7 @@
     "latitude": 46.824917,
     "longitude": 12.897797,
     "fotoWebcamId": "ederplan",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Ederplan"
     ]
@@ -4721,7 +4732,7 @@
     "latitude": 46.867848,
     "longitude": 13.832825,
     "fotoWebcamId": "falkert",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Sonnlift - Heidi Alm Bergresort Falkert"
     ]
@@ -4733,7 +4744,7 @@
     "latitude": 46.854345,
     "longitude": 13.823363,
     "fotoWebcamId": "falkert-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Falkert Nord"
     ]
@@ -4808,7 +4819,7 @@
     "latitude": 47.169367,
     "longitude": 13.69333,
     "fotoWebcamId": "fanningberg",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Fanningberg"
     ]
@@ -4890,7 +4901,7 @@
     "latitude": 47.232575,
     "longitude": 9.598371,
     "fotoWebcamId": "feldkirch",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Feldkirch"
     ]
@@ -5323,15 +5334,21 @@
   },
   {
     "name": "Fieberbrunn - Lärchfilzkogel",
-    "url": "https://saalbach.panomax.com/laerchfilzkogel",
+    "url": "https://fieberbrunn.panomax.com/laerchfilzkogel",
     "provider": "panomax",
     "latitude": 47.443985,
     "longitude": 12.548503,
     "camId": 1302,
-    "firstPano": "2016-12-22",
-    "aliases": [
-      "Lärchfilzkogel"
-    ]
+    "firstPano": "2016-12-22"
+  },
+  {
+    "name": "Fieberbrunn Doischberg",
+    "url": "https://fieberbrunn.panomax.com/doischberg",
+    "provider": "panomax",
+    "latitude": 47.456379,
+    "longitude": 12.565085,
+    "camId": 14477,
+    "firstPano": "2026-10-27"
   },
   {
     "name": "Fieberbrunn Reckmoos Bergstation",
@@ -5467,7 +5484,7 @@
     "latitude": 46.944325,
     "longitude": 13.150382,
     "fotoWebcamId": "flattach-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Flattach West"
     ]
@@ -5762,7 +5779,7 @@
     "latitude": 47.078201,
     "longitude": 12.756396,
     "fotoWebcamId": "freiwandeck",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Freiwandeck"
     ]
@@ -6336,7 +6353,7 @@
     "latitude": 46.95884,
     "longitude": 9.90114,
     "fotoWebcamId": "gargellen",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gargellen 2"
     ]
@@ -6362,7 +6379,7 @@
     "latitude": 46.96131,
     "longitude": 9.89152,
     "fotoWebcamId": "gargellen-sued",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Gargellen West",
@@ -6371,7 +6388,7 @@
     "latitude": 46.96131,
     "longitude": 9.89152,
     "fotoWebcamId": "gargellen-west",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Gartnerkofel",
@@ -6735,7 +6752,7 @@
     "latitude": 47.308876,
     "longitude": 13.232803,
     "fotoWebcamId": "gernkogel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "St.Johann-Alpendorf Gernkogel"
     ]
@@ -6924,7 +6941,7 @@
     "latitude": 47.03193,
     "longitude": 12.983222,
     "fotoWebcamId": "gletscher-alteck",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bergstation Altecklift"
     ]
@@ -6936,7 +6953,7 @@
     "latitude": 47.031013,
     "longitude": 13.01057,
     "fotoWebcamId": "gletscher-sued",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gletscher - Eissee"
     ]
@@ -6948,7 +6965,7 @@
     "latitude": 47.031879,
     "longitude": 13.010373,
     "fotoWebcamId": "gletscher-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gletscher - Panorama"
     ]
@@ -6960,7 +6977,7 @@
     "latitude": 47.039846,
     "longitude": 13.02068,
     "fotoWebcamId": "gletscher-schareck",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schareck / Mölltaler Gletscher"
     ]
@@ -6972,7 +6989,7 @@
     "latitude": 46.999863,
     "longitude": 13.022956,
     "fotoWebcamId": "gletscher-schwarzkopf",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gletscher - Schwarzkopf"
     ]
@@ -6993,7 +7010,7 @@
     "latitude": 47.021832,
     "longitude": 12.689609,
     "fotoWebcamId": "glocknerwinkel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Glocknerwinkel"
     ]
@@ -7120,7 +7137,7 @@
     "latitude": 46.779738,
     "longitude": 14.005642,
     "fotoWebcamId": "gnesau",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gnesau"
     ]
@@ -7802,7 +7819,7 @@
     "latitude": 47.122508,
     "longitude": 12.299828,
     "fotoWebcamId": "grossvenediger",
-    "captureInterval": 1800
+    "captureInterval": 3600
   },
   {
     "name": "Grossvenediger / Johannishütte",
@@ -8131,7 +8148,7 @@
     "latitude": 47.027605,
     "longitude": 13.089053,
     "fotoWebcamId": "hagener-huette",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Hahnenkamm Berg",
@@ -8217,7 +8234,7 @@
     "latitude": 47.20921365787,
     "longitude": 10.140728634,
     "fotoWebcamId": "haldenhof",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Haldensee - Neunerköpfle 2",
@@ -8353,7 +8370,7 @@
     "latitude": 47.307849,
     "longitude": 9.879913,
     "fotoWebcamId": "hasenbuehel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hasenbühel"
     ]
@@ -8531,7 +8548,7 @@
     "latitude": 46.861564,
     "longitude": 13.837807,
     "fotoWebcamId": "heidi-chalets",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Heidi-Chalets"
     ]
@@ -8543,7 +8560,7 @@
     "latitude": 46.861309,
     "longitude": 13.829691,
     "fotoWebcamId": "heidi-hotel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Heidi-Hotel"
     ]
@@ -8576,7 +8593,7 @@
     "latitude": 47.021,
     "longitude": 12.8773,
     "fotoWebcamId": "heiligenblut",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Heiligenblut / Zirbenhof"
     ]
@@ -8658,7 +8675,7 @@
     "latitude": 47.079697,
     "longitude": 15.412366,
     "fotoWebcamId": "helmut-list-halle",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Helmut List Halle"
     ]
@@ -9287,7 +9304,7 @@
     "latitude": 47.708967,
     "longitude": 14.912624,
     "fotoWebcamId": "hochkar",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hochkar 7"
     ]
@@ -9376,7 +9393,7 @@
     "latitude": 47.420139,
     "longitude": 13.06214,
     "fotoWebcamId": "hochkoenig",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Matrashaus am Hochkönig"
     ]
@@ -9430,7 +9447,7 @@
     "latitude": 47.82876,
     "longitude": 13.605403,
     "fotoWebcamId": "hochleckenhaus",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hochleckenhaus"
     ]
@@ -9580,7 +9597,7 @@
     "latitude": 47.673894,
     "longitude": 16.28241,
     "fotoWebcamId": "hochwolkersdorf",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hochwolkersdorf"
     ]
@@ -9847,7 +9864,7 @@
     "latitude": 46.909794,
     "longitude": 12.479249,
     "fotoWebcamId": "hopfgarten",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hopfgarten im Defereggental"
     ]
@@ -9893,6 +9910,15 @@
     "provider": "bergfex",
     "latitude": 47.247601,
     "longitude": 13.559698
+  },
+  {
+    "name": "Hotel Almhof Neustift - Milders",
+    "url": "https://almhof.panomax.com/stubaital",
+    "provider": "panomax",
+    "latitude": 47.100833,
+    "longitude": 11.281034,
+    "camId": 2767,
+    "firstPano": "2026-11-20"
   },
   {
     "name": "Hotel Alpensonne",
@@ -10263,7 +10289,7 @@
     "latitude": 47.258751,
     "longitude": 13.563356,
     "fotoWebcamId": "hundsfeldsee",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hundsfeldsee"
     ]
@@ -10512,7 +10538,7 @@
     "latitude": 47.305572,
     "longitude": 11.377861,
     "fotoWebcamId": "innsbruck",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Innsbruck 2"
     ]
@@ -10639,7 +10665,7 @@
     "latitude": 46.850675,
     "longitude": 10.167946,
     "fotoWebcamId": "jamtalferner",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Jauerling Bergstation",
@@ -10912,7 +10938,7 @@
     "latitude": 47.007477,
     "longitude": 12.647537,
     "fotoWebcamId": "kals",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kals am Großglockner 2"
     ]
@@ -10943,7 +10969,7 @@
     "latitude": 46.913221,
     "longitude": 12.58326,
     "fotoWebcamId": "kalsertal",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kalsertal"
     ]
@@ -10955,7 +10981,7 @@
     "latitude": 47.284186,
     "longitude": 11.875363,
     "fotoWebcamId": "das-kaltenbach",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Das Kaltenbach"
     ]
@@ -11614,7 +11640,7 @@
     "latitude": 46.81649,
     "longitude": 13.784527,
     "fotoWebcamId": "kirchheimerhof",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bad Kleinkirchheim"
     ]
@@ -11853,7 +11879,7 @@
     "latitude": 47.046266,
     "longitude": 12.943059,
     "fotoWebcamId": "kleinfleisskees",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kleinfleißkees"
     ]
@@ -11891,7 +11917,7 @@
     "latitude": 47.35123,
     "longitude": 10.148186,
     "fotoWebcamId": "kueren",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kleinwalsertal"
     ]
@@ -12279,7 +12305,7 @@
     "latitude": 47.256121,
     "longitude": 10.115857,
     "fotoWebcamId": "koerbersee",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Körbersee"
     ]
@@ -12326,7 +12352,7 @@
     "latitude": 47.186973,
     "longitude": 13.951427,
     "fotoWebcamId": "krakau",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Krakau"
     ]
@@ -12450,7 +12476,7 @@
     "latitude": 46.827946,
     "longitude": 12.312059,
     "fotoWebcamId": "kreuzspitze",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kreuzspitze"
     ]
@@ -12714,7 +12740,7 @@
     "latitude": 47.122508,
     "longitude": 12.299828,
     "fotoWebcamId": "kuersingerhuette",
-    "captureInterval": 1800
+    "captureInterval": 3600
   },
   {
     "name": "L1330 Pettenbach",
@@ -13126,7 +13152,7 @@
     "latitude": 47.2015,
     "longitude": 10.16695,
     "fotoWebcamId": "ruefikopf",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lech Rüfikopf"
     ]
@@ -13185,7 +13211,7 @@
     "latitude": 47.402468,
     "longitude": 12.702289,
     "fotoWebcamId": "asitz",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Großer Asitz / Gipfelkreuz"
     ]
@@ -13256,7 +13282,7 @@
     "latitude": 47.378603,
     "longitude": 11.145101,
     "fotoWebcamId": "leutasch",
-    "captureInterval": 600
+    "captureInterval": 3600
   },
   {
     "name": "Leutasch Moos",
@@ -13308,7 +13334,7 @@
     "latitude": 46.86035,
     "longitude": 12.80399,
     "fotoWebcamId": "faschingalm",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lienz Faschingalm"
     ]
@@ -13327,10 +13353,19 @@
     "latitude": 46.860338,
     "longitude": 12.803983,
     "fotoWebcamId": "lienz",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lienz/Zettersfeld"
     ]
+  },
+  {
+    "name": "Liesgelespitz",
+    "url": "https://www.foto-webcam.eu/webcam/liesgelespitz/",
+    "provider": "foto-webcam",
+    "latitude": 47.010163,
+    "longitude": 13.156476,
+    "fotoWebcamId": "liesgelespitz",
+    "captureInterval": 1800
   },
   {
     "name": "Liezen",
@@ -13414,7 +13449,7 @@
     "latitude": 47.588412,
     "longitude": 12.694699,
     "fotoWebcamId": "lofer",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lofer"
     ]
@@ -13551,7 +13586,7 @@
     "latitude": 47.020987,
     "longitude": 12.687957,
     "fotoWebcamId": "lucknerhaus",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lucknerhaus"
     ]
@@ -13670,7 +13705,7 @@
     "latitude": 47.36121327195,
     "longitude": 12.80524082032,
     "fotoWebcamId": "maishofen",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Maishofen Dorfplatz"
     ]
@@ -13682,7 +13717,7 @@
     "latitude": 47.382239,
     "longitude": 12.764779,
     "fotoWebcamId": "sausteige",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Maishofen Sausteige"
     ]
@@ -14056,7 +14091,7 @@
     "latitude": 46.986122,
     "longitude": 12.530486,
     "fotoWebcamId": "bethuberhof",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Matrei in Osttirol - Bethuberhof"
     ]
@@ -14068,7 +14103,7 @@
     "latitude": 47.010288,
     "longitude": 12.518056,
     "fotoWebcamId": "strumerhof",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Matrei Bergstation Goldried",
@@ -14091,7 +14126,7 @@
     "latitude": 46.994612,
     "longitude": 12.547861,
     "fotoWebcamId": "steigerhof",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Matrei in Osttirol"
     ]
@@ -14187,7 +14222,7 @@
     "latitude": 47.166807,
     "longitude": 11.860466,
     "fotoWebcamId": "mayrhofen",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mayrhofen"
     ]
@@ -14721,7 +14756,7 @@
     "latitude": 47.166238,
     "longitude": 12.711459,
     "fotoWebcamId": "mooserboden",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mooserboden"
     ]
@@ -14740,7 +14775,7 @@
     "latitude": 46.896542,
     "longitude": 12.915701,
     "fotoWebcamId": "lorenzalm",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lorenzalm (Kräuterwiesen)"
     ]
@@ -14752,7 +14787,7 @@
     "latitude": 46.928205,
     "longitude": 12.916311,
     "fotoWebcamId": "moertschach",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mörtschach / Klabischnighof"
     ]
@@ -14776,7 +14811,7 @@
     "latitude": 47.31269,
     "longitude": 11.142919,
     "fotoWebcamId": "moesern",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mösern 2"
     ]
@@ -15720,7 +15755,7 @@
     "latitude": 46.948143,
     "longitude": 13.168184,
     "fotoWebcamId": "obervellach",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Obervellach - Almgasthof Himmelbauer"
     ]
@@ -15739,7 +15774,7 @@
     "latitude": 47.106224,
     "longitude": 12.71515,
     "fotoWebcamId": "oberwalderhuette",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Oberwart Stadtzentrum",
@@ -16021,7 +16056,7 @@
     "latitude": 46.669331,
     "longitude": 13.904653,
     "fotoWebcamId": "ossiacherberg",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Ossiacherberg"
     ]
@@ -16421,7 +16456,7 @@
     "latitude": 47.295192,
     "longitude": 12.43088,
     "fotoWebcamId": "passthurn",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "PassThurn - Gasthof Hohe Brücke"
     ]
@@ -16513,7 +16548,7 @@
     "latitude": 47.57291,
     "longitude": 12.11221,
     "fotoWebcamId": "pendling-ost",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Pendling West",
@@ -16522,7 +16557,7 @@
     "latitude": 47.57289,
     "longitude": 12.11197,
     "fotoWebcamId": "pendling-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Pendlinghaus - Kufstein 2"
     ]
@@ -16562,7 +16597,7 @@
     "latitude": 47.217168,
     "longitude": 10.144845,
     "fotoWebcamId": "oberlech",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Oberlech - Pension Bergland"
     ]
@@ -17070,15 +17105,6 @@
     "longitude": 16.831873
   },
   {
-    "name": "Pointenhof",
-    "url": "https://www.foto-webcam.eu/webcam/pointenhof/",
-    "provider": "foto-webcam",
-    "latitude": 47.503542,
-    "longitude": 12.436067,
-    "fotoWebcamId": "pointenhof",
-    "captureInterval": 600
-  },
-  {
     "name": "Polinik",
     "url": "https://www.foto-webcam.eu/webcam/polinik/",
     "provider": "foto-webcam",
@@ -17130,7 +17156,7 @@
     "latitude": 46.6439,
     "longitude": 14.130025,
     "fotoWebcamId": "poertschach-a-w",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Pörtschach Süd"
     ]
@@ -17478,22 +17504,13 @@
     "longitude": 9.841851
   },
   {
-    "name": "Raggaschlucht 2",
-    "url": "https://www.foto-webcam.eu/webcam/raggaschlucht2/",
-    "provider": "foto-webcam",
-    "latitude": 46.924031,
-    "longitude": 13.140279,
-    "fotoWebcamId": "raggaschlucht2",
-    "captureInterval": 31536000
-  },
-  {
     "name": "Ramsau",
     "url": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/",
     "provider": "foto-webcam",
     "latitude": 47.42725,
     "longitude": 13.644859,
     "fotoWebcamId": "hotel-lindenhof",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Ramsau / Lindenhof - Ramsbergerhof"
     ]
@@ -17582,7 +17599,7 @@
     "latitude": 46.851116,
     "longitude": 12.928944,
     "fotoWebcamId": "rangersdorf",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Lainach/Rangersdorf - Hotel Margarethenbad"
     ]
@@ -17704,7 +17721,7 @@
     "latitude": 47.136667,
     "longitude": 12.940556,
     "fotoWebcamId": "rauris",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gamskopf/Rauris"
     ]
@@ -18315,7 +18332,7 @@
     "latitude": 47.306649,
     "longitude": 9.618008,
     "fotoWebcamId": "roethis-ost",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Röthis Ost"
     ]
@@ -18327,7 +18344,7 @@
     "latitude": 47.306648,
     "longitude": 9.618187,
     "fotoWebcamId": "roethis-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Röthis West"
     ]
@@ -18346,7 +18363,7 @@
     "latitude": 47.135232,
     "longitude": 12.627536,
     "fotoWebcamId": "rudolfshuette",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Rudolfshütte"
     ]
@@ -18384,7 +18401,7 @@
     "latitude": 46.866,
     "longitude": 10.169416,
     "fotoWebcamId": "russkopf",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Saalbach",
@@ -18471,7 +18488,7 @@
     "latitude": 47.416719,
     "longitude": 12.84778,
     "fotoWebcamId": "saalfelden",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Saalfelden"
     ]
@@ -18922,7 +18939,7 @@
     "latitude": 47.040543,
     "longitude": 11.702469,
     "fotoWebcamId": "schlegeis",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schlegeis"
     ]
@@ -18992,7 +19009,7 @@
     "latitude": 47.365283,
     "longitude": 12.820947,
     "fotoWebcamId": "schlosskammer",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Maishofen - Schloss Kammer"
     ]
@@ -19058,7 +19075,7 @@
     "latitude": 47.205755,
     "longitude": 10.137962,
     "fotoWebcamId": "schmelzhof",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schmelzhof"
     ]
@@ -19311,7 +19328,7 @@
     "latitude": 47.256754,
     "longitude": 10.094002,
     "fotoWebcamId": "schroecken",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schröcken"
     ]
@@ -19330,7 +19347,7 @@
     "latitude": 47.0819366,
     "longitude": 9.9257658,
     "fotoWebcamId": "schruns",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schruns"
     ]
@@ -19342,7 +19359,7 @@
     "latitude": 46.93127,
     "longitude": 14.762633,
     "fotoWebcamId": "schulterkogel",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Prebl/Schulterkogel"
     ]
@@ -19382,7 +19399,7 @@
     "latitude": 47.162799,
     "longitude": 12.738906,
     "fotoWebcamId": "schwaigerhaus",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Heinrich-Schwaiger-Haus"
     ]
@@ -19415,7 +19432,7 @@
     "latitude": 47.636144,
     "longitude": 16.361593,
     "fotoWebcamId": "schwarzenbach",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Schwarzenbach Museumsturm"
     ]
@@ -19547,7 +19564,7 @@
     "latitude": 47.329114,
     "longitude": 11.16102,
     "fotoWebcamId": "seefeld",
-    "captureInterval": 600,
+    "captureInterval": 3600,
     "aliases": [
       "Seefeld 2"
     ]
@@ -19632,7 +19649,7 @@
     "latitude": 47.26401,
     "longitude": 13.565353,
     "fotoWebcamId": "obertauern3",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Seekarhaus"
     ]
@@ -19644,7 +19661,7 @@
     "latitude": 47.270653,
     "longitude": 13.546783,
     "fotoWebcamId": "obertauern2",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Seekarhaus - Bergstation Seekarspitzbahn"
     ]
@@ -19656,7 +19673,7 @@
     "latitude": 47.264331,
     "longitude": 13.563861,
     "fotoWebcamId": "obertauern1",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Seekarhaus - Obertauern"
     ]
@@ -19841,7 +19858,7 @@
     "latitude": 47.439096,
     "longitude": 10.011797,
     "fotoWebcamId": "sibratsgfaell",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Sibratsgfäll"
     ]
@@ -19949,7 +19966,7 @@
     "latitude": 47.500701,
     "longitude": 13.624408,
     "fotoWebcamId": "simonyhuette",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Simonyhütte"
     ]
@@ -20326,7 +20343,7 @@
     "latitude": 47.483955,
     "longitude": 13.290477,
     "fotoWebcamId": "hackelhuette",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Söldenhütte Nord",
@@ -20335,7 +20352,7 @@
     "latitude": 47.480731,
     "longitude": 13.292459,
     "fotoWebcamId": "hackelhuette-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Hackelhütte"
     ]
@@ -20460,7 +20477,7 @@
     "latitude": 47.053979,
     "longitude": 12.957484,
     "fotoWebcamId": "sonnblick",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Sonnblick"
     ]
@@ -20666,7 +20683,7 @@
     "latitude": 47.09494,
     "longitude": 10.225127,
     "fotoWebcamId": "ewa",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "St. Anton - Wasserschloss KW Kartell"
     ]
@@ -20678,7 +20695,7 @@
     "latitude": 47.13442,
     "longitude": 10.224083,
     "fotoWebcamId": "st-anton",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Galzig - St. Anton Ost"
     ]
@@ -20770,7 +20787,7 @@
     "latitude": 46.917213,
     "longitude": 12.322638,
     "fotoWebcamId": "stjakob",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "St. Jakob im Defereggental"
     ]
@@ -20838,7 +20855,7 @@
     "latitude": 47.54576,
     "longitude": 12.39558,
     "fotoWebcamId": "st-johann-in-tirol",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "St. Johann in Tirol"
     ]
@@ -20850,7 +20867,7 @@
     "latitude": 47.52612,
     "longitude": 12.487678,
     "fotoWebcamId": "st-johann-in-tirol-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Kalkstein - St. Johann in Tirol"
     ]
@@ -21175,7 +21192,7 @@
     "latitude": 46.927657,
     "longitude": 12.435715,
     "fotoWebcamId": "stveit",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "St. Veit in Defereggen"
     ]
@@ -21653,7 +21670,7 @@
     "latitude": 47.149496,
     "longitude": 10.165952,
     "fotoWebcamId": "stuben",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Stuben"
     ]
@@ -22154,7 +22171,7 @@
     "latitude": 47.50004,
     "longitude": 10.506507,
     "fotoWebcamId": "tannheimertal",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Tannheimertal"
     ]
@@ -22508,7 +22525,7 @@
     "latitude": 47.070811,
     "longitude": 13.115401,
     "fotoWebcamId": "thomaseck",
-    "captureInterval": 1800
+    "captureInterval": 31536000
   },
   {
     "name": "Thonnerhof Aigen im Ennstal",
@@ -22676,7 +22693,7 @@
     "latitude": 47.50413,
     "longitude": 11.49251,
     "fotoWebcamId": "toelzer-huette",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Toni-Seelos-Schanze",
@@ -22842,7 +22859,7 @@
     "latitude": 47.872932,
     "longitude": 13.833658,
     "fotoWebcamId": "traunstein-sued",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gmundner Hütte am Traunstein"
     ]
@@ -22854,7 +22871,7 @@
     "latitude": 47.872985,
     "longitude": 13.833632,
     "fotoWebcamId": "traunstein",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Gmundner Hütte am Traunstein 2"
     ]
@@ -22918,7 +22935,7 @@
     "latitude": 47.088028,
     "longitude": 11.420534,
     "fotoWebcamId": "trins",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Trins"
     ]
@@ -22944,7 +22961,7 @@
     "latitude": 47.109119,
     "longitude": 11.8257,
     "fotoWebcamId": "tristner",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Tristner - Ginzling"
     ]
@@ -22991,7 +23008,7 @@
     "latitude": 47.065405,
     "longitude": 9.912421,
     "fotoWebcamId": "tschagguns",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Tschagguns"
     ]
@@ -23101,7 +23118,7 @@
     "latitude": 46.921064,
     "longitude": 13.860498,
     "fotoWebcamId": "turrach-ost",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Turracherhöhe/Hirschkogel"
     ]
@@ -23113,7 +23130,7 @@
     "latitude": 46.921556,
     "longitude": 13.889706,
     "fotoWebcamId": "turrach-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Turracherhöhe Weitentallift"
     ]
@@ -23233,7 +23250,7 @@
     "latitude": 47.184268,
     "longitude": 11.775214,
     "fotoWebcamId": "tuxertal",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Wanglspitz - Tuxertal"
     ]
@@ -23397,7 +23414,7 @@
     "latitude": 47.259998,
     "longitude": 11.384167,
     "fotoWebcamId": "innsbruck-uni",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "UNI Innsbruck"
     ]
@@ -23409,7 +23426,7 @@
     "latitude": 47.264167,
     "longitude": 11.384111,
     "fotoWebcamId": "innsbruck-uni-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "UNI Innsbruck West"
     ]
@@ -23420,6 +23437,15 @@
     "provider": "bergfex",
     "latitude": 47.907505,
     "longitude": 13.528229
+  },
+  {
+    "name": "Unken-Heutal",
+    "url": "https://terra-hd.com/heutal/",
+    "provider": "foto-webcam",
+    "latitude": 47.66698,
+    "longitude": 12.61317,
+    "fotoWebcamId": "heutal",
+    "captureInterval": 600
   },
   {
     "name": "Unterach am Attersee",
@@ -23690,7 +23716,7 @@
     "latitude": 47.00832,
     "longitude": 12.470775,
     "fotoWebcamId": "virgen-west",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Virgen Sonnberg"
     ]
@@ -23702,7 +23728,7 @@
     "latitude": 46.990593,
     "longitude": 12.44769,
     "fotoWebcamId": "virgen-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Virgen Würfelehütte"
     ]
@@ -23723,7 +23749,7 @@
     "latitude": 47.2091869,
     "longitude": 9.59104043,
     "fotoWebcamId": "vorderaelpele",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Vorderälpele"
     ]
@@ -23925,7 +23951,7 @@
     "latitude": 47.069218,
     "longitude": 12.838868,
     "fotoWebcamId": "wallackhaus-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mesenatenhütte, Wallackhaus"
     ]
@@ -23937,7 +23963,7 @@
     "latitude": 47.072917,
     "longitude": 12.839589,
     "fotoWebcamId": "wallackhaus",
-    "captureInterval": 600
+    "captureInterval": 1800
   },
   {
     "name": "Wallern",
@@ -24056,7 +24082,7 @@
     "latitude": 47.18192,
     "longitude": 12.7006,
     "fotoWebcamId": "wasserfallboden",
-    "captureInterval": 600,
+    "captureInterval": 3600,
     "aliases": [
       "Kaprun - Wasserfallboden"
     ]
@@ -24359,6 +24385,15 @@
     "longitude": 15.752603
   },
   {
+    "name": "Werfen Sendemast Feuerseng",
+    "url": "https://werfen.panomax.com",
+    "provider": "panomax",
+    "latitude": 47.48414,
+    "longitude": 13.178518,
+    "camId": 3348,
+    "firstPano": "2026-11-05"
+  },
+  {
     "name": "Werzers Hotel Resort",
     "url": "https://content.bergfex.at/webcam/?id=22378&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -24511,7 +24546,7 @@
     "latitude": 48.31067,
     "longitude": 16.38251,
     "fotoWebcamId": "bisamberg",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Bisamberg"
     ]
@@ -24523,7 +24558,7 @@
     "latitude": 48.233518,
     "longitude": 16.411176,
     "fotoWebcamId": "wien",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Wien - Brigittenau"
     ]
@@ -24654,7 +24689,7 @@
     "latitude": 47.671391,
     "longitude": 14.984086,
     "fotoWebcamId": "wildalpen",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Wildalpen -  Löwekogel"
     ]
@@ -24680,7 +24715,7 @@
     "latitude": 47.52612,
     "longitude": 12.487678,
     "fotoWebcamId": "wilder-kaiser",
-    "captureInterval": 600,
+    "captureInterval": 3600,
     "aliases": [
       "Kalkstein - St. Johann in Tirol 2"
     ]
@@ -24773,7 +24808,7 @@
     "latitude": 46.872885,
     "longitude": 12.86306,
     "fotoWebcamId": "winklern",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Winklern im Mölltal / Penzelberg"
     ]
@@ -24875,7 +24910,7 @@
     "latitude": 48.060026,
     "longitude": 13.241444,
     "fotoWebcamId": "wp-munderfing",
-    "captureInterval": 600
+    "captureInterval": 31536000
   },
   {
     "name": "Wurbauerkogel Windischgarsten",
@@ -24996,7 +25031,7 @@
     "latitude": 47.49905,
     "longitude": 9.68625,
     "fotoWebcamId": "yc-hard-nord",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "YC Hard Nord"
     ]
@@ -25008,7 +25043,7 @@
     "latitude": 47.49905,
     "longitude": 9.68625,
     "fotoWebcamId": "yc-hard-ost",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "YC Hard Ost"
     ]
@@ -25020,7 +25055,7 @@
     "latitude": 47.49905,
     "longitude": 9.68625,
     "fotoWebcamId": "yc-hard-sued",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "YC Hard Süd"
     ]
@@ -25121,7 +25156,7 @@
     "latitude": 46.946702,
     "longitude": 13.748674,
     "fotoWebcamId": "zechneralm",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Zechneralm"
     ]
@@ -25161,7 +25196,7 @@
     "latitude": 47.334816,
     "longitude": 12.822689,
     "fotoWebcamId": "zellamsee",
-    "captureInterval": 600,
+    "captureInterval": 1800,
     "aliases": [
       "Mitterberg bei Thumersbach"
     ]
