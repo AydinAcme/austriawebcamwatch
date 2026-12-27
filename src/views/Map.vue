@@ -3,10 +3,9 @@ import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import { useHead } from '@unhead/vue'
 
 import 'leaflet/dist/leaflet.css';
-import "leaflet.markercluster/dist/MarkerCluster.css";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import L from "leaflet";
-import "leaflet.markercluster/dist/leaflet.markercluster.js";
+import { MarkerClusterGroup } from "leaflet.markercluster";
 
 import {
   Dialog,
@@ -53,7 +52,7 @@ const currentProvider = computed(() => providers.find((p) => p.value === provide
 let markerCluster = null
 
 const addMarkers = (map) => {
-  markerCluster = L.markerClusterGroup({
+  markerCluster = new MarkerClusterGroup({
     showCoverageOnHover: false,
     removeOutsideVisibleBounds: true,
     chunkedLoading: true,
