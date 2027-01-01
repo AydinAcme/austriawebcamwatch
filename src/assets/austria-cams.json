@@ -837,8 +837,8 @@
     "name": "Ankogel Berg",
     "url": "https://www.foto-webcam.eu/webcam/ankogel-nord/",
     "provider": "foto-webcam",
-    "latitude": 47.042463,
-    "longitude": 13.215336,
+    "latitude": "47.042419",
+    "longitude": "13.215609",
     "fotoWebcamId": "ankogel-nord",
     "captureInterval": 600,
     "aliases": [
@@ -849,8 +849,8 @@
     "name": "Ankogel Süd",
     "url": "https://www.foto-webcam.eu/webcam/ankogel-sued/",
     "provider": "foto-webcam",
-    "latitude": 47.027039,
-    "longitude": 13.19056,
+    "latitude": "47.027707",
+    "longitude": "13.193900",
     "fotoWebcamId": "ankogel-sued",
     "captureInterval": 600,
     "aliases": [
@@ -1342,39 +1342,11 @@
     "longitude": 13.06052
   },
   {
-    "name": "Bad Kleinkirchheim - Bachlift",
-    "url": "https://content.bergfex.at/webcam/?id=11540&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.812459,
-    "longitude": 13.783802
-  },
-  {
     "name": "Bad Kleinkirchheim - Brunnach 2",
     "url": "https://content.bergfex.at/webcam/?id=23385&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
     "latitude": 46.856532,
     "longitude": 13.749977
-  },
-  {
-    "name": "Bad Kleinkirchheim - Maibrunn Berg",
-    "url": "https://content.bergfex.at/webcam/?id=9607&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.789666,
-    "longitude": 13.793786
-  },
-  {
-    "name": "Bad Kleinkirchheim - Rosennock / Wiesernock",
-    "url": "https://content.bergfex.at/webcam/?id=9606&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.847149,
-    "longitude": 13.738741
-  },
-  {
-    "name": "Bad Kleinkirchheim - Sonnleitenlift",
-    "url": "https://content.bergfex.at/webcam/?id=11208&initTagManager=1&showCopyright=0",
-    "provider": "bergfex",
-    "latitude": 46.844938,
-    "longitude": 13.763769
   },
   {
     "name": "Bad Kleinkirchheim 2",
@@ -2726,6 +2698,15 @@
     "longitude": 10.648048
   },
   {
+    "name": "Berliner Hütte",
+    "url": "https://www.foto-webcam.eu/webcam/berlinerhuette/",
+    "provider": "foto-webcam",
+    "latitude": 47.025049,
+    "longitude": 11.813689,
+    "fotoWebcamId": "berlinerhuette",
+    "captureInterval": 1800
+  },
+  {
     "name": "Bezau Bergbahnen",
     "url": "https://content.bergfex.at/webcam/?id=18747&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -2927,6 +2908,18 @@
     ]
   },
   {
+    "name": "BKK - Bachareal",
+    "url": "https://www.foto-webcam.eu/webcam/bachlift/",
+    "provider": "foto-webcam",
+    "latitude": 46.812459,
+    "longitude": 13.783802,
+    "fotoWebcamId": "bachlift",
+    "captureInterval": 300,
+    "aliases": [
+      "Bad Kleinkirchheim - Bachlift"
+    ]
+  },
+  {
     "name": "BKK - Country Trail",
     "url": "https://www.foto-webcam.eu/webcam/countrytrail/",
     "provider": "foto-webcam",
@@ -2942,12 +2935,24 @@
     "name": "BKK - Kaiserburg",
     "url": "https://www.foto-webcam.eu/webcam/kaiserburg/",
     "provider": "foto-webcam",
-    "latitude": 46.786094,
-    "longitude": 13.818127,
+    "latitude": "46.786074",
+    "longitude": "13.818126",
     "fotoWebcamId": "kaiserburg",
     "captureInterval": 300,
     "aliases": [
       "Bad Kleinkirchheim - Kaiserburg"
+    ]
+  },
+  {
+    "name": "BKK - Maibrunn Berg",
+    "url": "https://www.foto-webcam.eu/webcam/maibrunn/",
+    "provider": "foto-webcam",
+    "latitude": 46.789666,
+    "longitude": 13.793786,
+    "fotoWebcamId": "maibrunn",
+    "captureInterval": "600",
+    "aliases": [
+      "Bad Kleinkirchheim - Maibrunn Berg"
     ]
   },
   {
@@ -2960,13 +2965,28 @@
     "captureInterval": 300
   },
   {
-    "name": "BKK - Rollbob",
-    "url": "https://www.foto-webcam.eu/webcam/rollbob/",
+    "name": "BKK - Scharte",
+    "url": "https://www.foto-webcam.eu/webcam/rosennockabfahrt/",
     "provider": "foto-webcam",
-    "latitude": 46.812242,
-    "longitude": 13.798735,
-    "fotoWebcamId": "rollbob",
-    "captureInterval": 300
+    "latitude": 46.847149,
+    "longitude": 13.738741,
+    "fotoWebcamId": "rosennockabfahrt",
+    "captureInterval": 600,
+    "aliases": [
+      "Bad Kleinkirchheim - Rosennock / Wiesernock"
+    ]
+  },
+  {
+    "name": "BKK - Sonnleitenlift",
+    "url": "https://www.foto-webcam.eu/webcam/sonnleitenlift/",
+    "provider": "foto-webcam",
+    "latitude": 46.844938,
+    "longitude": 13.763769,
+    "fotoWebcamId": "sonnleitenlift",
+    "captureInterval": 300,
+    "aliases": [
+      "Bad Kleinkirchheim - Sonnleitenlift"
+    ]
   },
   {
     "name": "BKK - Spitzeck",
@@ -3008,10 +3028,10 @@
     "name": "BKK - Wiesernock",
     "url": "https://www.foto-webcam.eu/webcam/wiesernock/",
     "provider": "foto-webcam",
-    "latitude": 46.829511,
-    "longitude": 13.745009,
+    "latitude": "46.829957",
+    "longitude": "13.744590",
     "fotoWebcamId": "wiesernock",
-    "captureInterval": "600",
+    "captureInterval": 1800,
     "aliases": [
       "BKK - Wiesernock"
     ]
@@ -3555,8 +3575,8 @@
     "name": "Carl-von-Stahl-Haus",
     "url": "https://www.foto-webcam.eu/webcam/stahlhaus/",
     "provider": "foto-webcam",
-    "latitude": 47.574606,
-    "longitude": 13.042405,
+    "latitude": "47.574557",
+    "longitude": "13.042731",
     "fotoWebcamId": "stahlhaus",
     "captureInterval": 600
   },
@@ -3788,8 +3808,8 @@
     "name": "Dellach im Drautal",
     "url": "https://www.foto-webcam.eu/webcam/dellach/",
     "provider": "foto-webcam",
-    "latitude": 46.730812,
-    "longitude": 13.088379,
+    "latitude": "46.725375",
+    "longitude": "13.081397",
     "fotoWebcamId": "dellach",
     "captureInterval": 600,
     "aliases": [
@@ -4137,6 +4157,15 @@
     "longitude": 12.21507
   },
   {
+    "name": "Ebene Reichenau",
+    "url": "https://www.foto-webcam.eu/webcam/ebenereichenau/",
+    "provider": "foto-webcam",
+    "latitude": "46.841500",
+    "longitude": "13.893028",
+    "fotoWebcamId": "ebenereichenau",
+    "captureInterval": 1800
+  },
+  {
     "name": "Ebensee - Rindbach",
     "url": "https://content.bergfex.at/webcam/?id=10956&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -4404,6 +4433,15 @@
     "longitude": 15.439392
   },
   {
+    "name": "Eispark Osttirol",
+    "url": "https://www.foto-webcam.eu/webcam/eispark-osttirol/",
+    "provider": "foto-webcam",
+    "latitude": 47.126126,
+    "longitude": 12.479778,
+    "fotoWebcamId": "eispark-osttirol",
+    "captureInterval": 1800
+  },
+  {
     "name": "Elisabethkirche",
     "url": "https://content.bergfex.at/webcam/?id=4684&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -4612,6 +4650,15 @@
     ]
   },
   {
+    "name": "Erpfendorf",
+    "url": "https://www.foto-webcam.eu/webcam/erpfendorf/",
+    "provider": "foto-webcam",
+    "latitude": 47.576878,
+    "longitude": 12.476466,
+    "fotoWebcamId": "erpfendorf",
+    "captureInterval": 600
+  },
+  {
     "name": "Ertl",
     "url": "https://content.bergfex.at/webcam/?id=13740&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -4715,10 +4762,19 @@
     "longitude": 13.838198
   },
   {
+    "name": "Falkert Berg",
+    "url": "https://www.foto-webcam.eu/webcam/falkert-berg/",
+    "provider": "foto-webcam",
+    "latitude": 46.87004,
+    "longitude": 13.81983,
+    "fotoWebcamId": "falkert-berg",
+    "captureInterval": 600
+  },
+  {
     "name": "Falkert Heidialm",
     "url": "https://www.foto-webcam.eu/webcam/falkert/",
     "provider": "foto-webcam",
-    "latitude": 46.867848,
+    "latitude": "46.867717",
     "longitude": 13.832825,
     "fotoWebcamId": "falkert",
     "captureInterval": 600,
@@ -4730,8 +4786,8 @@
     "name": "Falkert Nord",
     "url": "https://www.foto-webcam.eu/webcam/falkert-nord/",
     "provider": "foto-webcam",
-    "latitude": 46.854345,
-    "longitude": 13.823363,
+    "latitude": "46.854503",
+    "longitude": "13.828892",
     "fotoWebcamId": "falkert-nord",
     "captureInterval": 600,
     "aliases": [
@@ -4887,8 +4943,8 @@
     "name": "Feldkirch",
     "url": "https://www.foto-webcam.eu/webcam/feldkirch/",
     "provider": "foto-webcam",
-    "latitude": 47.232575,
-    "longitude": 9.598371,
+    "latitude": "47.232523",
+    "longitude": "9.598424",
     "fotoWebcamId": "feldkirch",
     "captureInterval": 600,
     "aliases": [
@@ -5323,15 +5379,21 @@
   },
   {
     "name": "Fieberbrunn - Lärchfilzkogel",
-    "url": "https://saalbach.panomax.com/laerchfilzkogel",
+    "url": "https://fieberbrunn.panomax.com/laerchfilzkogel",
     "provider": "panomax",
     "latitude": 47.443985,
     "longitude": 12.548503,
     "camId": 1302,
-    "firstPano": "2016-12-22",
-    "aliases": [
-      "Lärchfilzkogel"
-    ]
+    "firstPano": "2016-12-22"
+  },
+  {
+    "name": "Fieberbrunn Doischberg",
+    "url": "https://fieberbrunn.panomax.com/doischberg",
+    "provider": "panomax",
+    "latitude": 47.456379,
+    "longitude": 12.565085,
+    "camId": 14477,
+    "firstPano": "2026-10-27"
   },
   {
     "name": "Fieberbrunn Reckmoos Bergstation",
@@ -6359,8 +6421,8 @@
     "name": "Gargellen Süd",
     "url": "https://www.foto-webcam.eu/webcam/gargellen-sued/",
     "provider": "foto-webcam",
-    "latitude": 46.96131,
-    "longitude": 9.89152,
+    "latitude": "46.961335",
+    "longitude": "9.891500",
     "fotoWebcamId": "gargellen-sued",
     "captureInterval": 600
   },
@@ -6368,8 +6430,8 @@
     "name": "Gargellen West",
     "url": "https://www.foto-webcam.eu/webcam/gargellen-west/",
     "provider": "foto-webcam",
-    "latitude": 46.96131,
-    "longitude": 9.89152,
+    "latitude": "46.961320",
+    "longitude": "9.891544",
     "fotoWebcamId": "gargellen-west",
     "captureInterval": 600
   },
@@ -6921,8 +6983,8 @@
     "name": "Gletscher - Alteck",
     "url": "https://www.foto-webcam.eu/webcam/gletscher-alteck/",
     "provider": "foto-webcam",
-    "latitude": 47.03193,
-    "longitude": 12.983222,
+    "latitude": "47.028673",
+    "longitude": "12.987020",
     "fotoWebcamId": "gletscher-alteck",
     "captureInterval": 600,
     "aliases": [
@@ -7802,7 +7864,7 @@
     "latitude": 47.122508,
     "longitude": 12.299828,
     "fotoWebcamId": "grossvenediger",
-    "captureInterval": 1800
+    "captureInterval": 3600
   },
   {
     "name": "Grossvenediger / Johannishütte",
@@ -9895,6 +9957,15 @@
     "longitude": 13.559698
   },
   {
+    "name": "Hotel Almhof Neustift - Milders",
+    "url": "https://almhof.panomax.com/stubaital",
+    "provider": "panomax",
+    "latitude": 47.100833,
+    "longitude": 11.281034,
+    "camId": 2767,
+    "firstPano": "2026-11-20"
+  },
+  {
     "name": "Hotel Alpensonne",
     "url": "https://content.bergfex.at/webcam/?id=26141&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -10940,8 +11011,8 @@
     "name": "Kalsertal",
     "url": "https://www.foto-webcam.eu/webcam/kalsertal/",
     "provider": "foto-webcam",
-    "latitude": 46.913221,
-    "longitude": 12.58326,
+    "latitude": "46.912985",
+    "longitude": "12.583022",
     "fotoWebcamId": "kalsertal",
     "captureInterval": 600,
     "aliases": [
@@ -12592,6 +12663,15 @@
     "longitude": 9.984727
   },
   {
+    "name": "Kronberg Schilift",
+    "url": "https://kronberg.panomax.com",
+    "provider": "panomax",
+    "latitude": 47.903048,
+    "longitude": 13.496631,
+    "camId": 14530,
+    "firstPano": "2026-12-12"
+  },
+  {
     "name": "Kronen Zeitung - Zentrale Wien",
     "url": "https://kronen-zeitung.panomax.com/wien",
     "provider": "panomax",
@@ -12714,7 +12794,7 @@
     "latitude": 47.122508,
     "longitude": 12.299828,
     "fotoWebcamId": "kuersingerhuette",
-    "captureInterval": 1800
+    "captureInterval": 3600
   },
   {
     "name": "L1330 Pettenbach",
@@ -13331,6 +13411,15 @@
     "aliases": [
       "Lienz/Zettersfeld"
     ]
+  },
+  {
+    "name": "Liesgelespitz",
+    "url": "https://www.foto-webcam.eu/webcam/liesgelespitz/",
+    "provider": "foto-webcam",
+    "latitude": 47.010163,
+    "longitude": 13.156476,
+    "fotoWebcamId": "liesgelespitz",
+    "captureInterval": 1800
   },
   {
     "name": "Liezen",
@@ -17070,15 +17159,6 @@
     "longitude": 16.831873
   },
   {
-    "name": "Pointenhof",
-    "url": "https://www.foto-webcam.eu/webcam/pointenhof/",
-    "provider": "foto-webcam",
-    "latitude": 47.503542,
-    "longitude": 12.436067,
-    "fotoWebcamId": "pointenhof",
-    "captureInterval": 600
-  },
-  {
     "name": "Polinik",
     "url": "https://www.foto-webcam.eu/webcam/polinik/",
     "provider": "foto-webcam",
@@ -17476,15 +17556,6 @@
     "provider": "bergfex",
     "latitude": 47.211127,
     "longitude": 9.841851
-  },
-  {
-    "name": "Raggaschlucht 2",
-    "url": "https://www.foto-webcam.eu/webcam/raggaschlucht2/",
-    "provider": "foto-webcam",
-    "latitude": 46.924031,
-    "longitude": 13.140279,
-    "fotoWebcamId": "raggaschlucht2",
-    "captureInterval": 31536000
   },
   {
     "name": "Ramsau",
@@ -18685,7 +18756,7 @@
     "name": "Schafkopf - Unterberg",
     "url": "https://pano.mayrhofen.at/unterberg",
     "provider": "panomax",
-    "latitude": 47.19137,
+    "latitude": 47.191371,
     "longitude": 11.790784,
     "camId": 1435,
     "firstPano": "2017-08-10",
@@ -19742,8 +19813,8 @@
     "name": "Sender Gaisberg",
     "url": "https://gaisberg.panomax.com",
     "provider": "panomax",
-    "latitude": 47.805187,
-    "longitude": 13.11201,
+    "latitude": 47.805328,
+    "longitude": 13.112072,
     "camId": 2227,
     "firstPano": "2023-01-02",
     "aliases": [
@@ -20675,13 +20746,22 @@
     "name": "St. Anton Galzig",
     "url": "https://www.foto-webcam.eu/webcam/st-anton/",
     "provider": "foto-webcam",
-    "latitude": 47.13442,
-    "longitude": 10.224083,
+    "latitude": "47.130818",
+    "longitude": "10.231025",
     "fotoWebcamId": "st-anton",
     "captureInterval": 600,
     "aliases": [
       "Galzig - St. Anton Ost"
     ]
+  },
+  {
+    "name": "St. Anton Kapall - Bergstation - Restaurant",
+    "url": "https://skiarlberg-stanton.panomax.com",
+    "provider": "panomax",
+    "latitude": 47.148041,
+    "longitude": 10.249802,
+    "camId": 12804,
+    "firstPano": "2026-12-03"
   },
   {
     "name": "St. Barbara im Mürztal - Freibad",
@@ -20847,8 +20927,8 @@
     "name": "St. Johann i.T. West",
     "url": "https://www.foto-webcam.eu/webcam/st-johann-in-tirol-west/",
     "provider": "foto-webcam",
-    "latitude": 47.52612,
-    "longitude": 12.487678,
+    "latitude": "47.526753",
+    "longitude": "12.481678",
     "fotoWebcamId": "st-johann-in-tirol-west",
     "captureInterval": 600,
     "aliases": [
@@ -21193,6 +21273,15 @@
     "provider": "bergfex",
     "latitude": 48.085143,
     "longitude": 13.863466
+  },
+  {
+    "name": "Stadt Salzburg - Museum der Moderne Mönchsberg",
+    "url": "https://salzburg.panomax.com/mdm",
+    "provider": "panomax",
+    "latitude": 47.801208,
+    "longitude": 13.038162,
+    "camId": 3159,
+    "firstPano": "2026-12-10"
   },
   {
     "name": "Stadtamt Feldbach",
@@ -23422,6 +23511,15 @@
     "longitude": 13.528229
   },
   {
+    "name": "Unken-Heutal",
+    "url": "https://terra-hd.com/heutal/",
+    "provider": "foto-webcam",
+    "latitude": 47.66698,
+    "longitude": 12.61317,
+    "fotoWebcamId": "heutal",
+    "captureInterval": 600
+  },
+  {
     "name": "Unterach am Attersee",
     "url": "https://content.bergfex.at/webcam/?id=24199&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -23922,8 +24020,8 @@
     "name": "Wallackhaus Nord",
     "url": "https://www.foto-webcam.eu/webcam/wallackhaus-nord/",
     "provider": "foto-webcam",
-    "latitude": 47.069218,
-    "longitude": 12.838868,
+    "latitude": "47.069201",
+    "longitude": "12.839246",
     "fotoWebcamId": "wallackhaus-nord",
     "captureInterval": 600,
     "aliases": [
@@ -23934,8 +24032,8 @@
     "name": "Wallackhaus Süd",
     "url": "https://www.foto-webcam.eu/webcam/wallackhaus/",
     "provider": "foto-webcam",
-    "latitude": 47.072917,
-    "longitude": 12.839589,
+    "latitude": "47.072986",
+    "longitude": "12.839677",
     "fotoWebcamId": "wallackhaus",
     "captureInterval": 600
   },
@@ -24359,6 +24457,15 @@
     "longitude": 15.752603
   },
   {
+    "name": "Werfen Sendemast Feuerseng",
+    "url": "https://werfen.panomax.com",
+    "provider": "panomax",
+    "latitude": 47.48414,
+    "longitude": 13.178518,
+    "camId": 3348,
+    "firstPano": "2026-11-05"
+  },
+  {
     "name": "Werzers Hotel Resort",
     "url": "https://content.bergfex.at/webcam/?id=22378&initTagManager=1&showCopyright=0",
     "provider": "bergfex",
@@ -24677,8 +24784,8 @@
     "name": "Wilder Kaiser",
     "url": "https://www.foto-webcam.eu/webcam/wilder-kaiser/",
     "provider": "foto-webcam",
-    "latitude": 47.52612,
-    "longitude": 12.487678,
+    "latitude": "47.526753",
+    "longitude": "12.481678",
     "fotoWebcamId": "wilder-kaiser",
     "captureInterval": 600,
     "aliases": [
@@ -24875,7 +24982,7 @@
     "latitude": 48.060026,
     "longitude": 13.241444,
     "fotoWebcamId": "wp-munderfing",
-    "captureInterval": 600
+    "captureInterval": 3600
   },
   {
     "name": "Wurbauerkogel Windischgarsten",
